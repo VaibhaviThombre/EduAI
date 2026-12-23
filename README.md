@@ -1,0 +1,2 @@
+# EduAI
+Academic Management System
