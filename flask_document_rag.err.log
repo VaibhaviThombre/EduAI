@@ -1,0 +1,55 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 37277.88it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 34561.06it/s]
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [05/Jun/2026 22:48:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:48:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:48:56] "GET /static/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [05/Jun/2026 22:48:56] "GET /get-quizzes HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:48:56] "GET /api/students HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:48:58] "POST /auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:49:01] "GET /teacher-dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:49:01] "GET /static/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [05/Jun/2026 22:49:01] "GET /api/analytics HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:49:01] "GET /get-quizzes HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:49:01] "GET /api/students HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:49:03] "GET /chatbot-page HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:49:03] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:49:03] "GET /documents HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:50:06] "GET /chatbot-page HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:50:06] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:50:06] "GET /documents HTTP/1.1" 200 -
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 4484.54it/s]
+127.0.0.1 - - [05/Jun/2026 22:50:21] "POST /chatbot HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:50:21] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:50:48] "POST /chatbot HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:50:48] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:51:04] "POST /chatbot HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:51:04] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:51:19] "POST /chatbot HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:51:19] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:58:20] "POST /chatbot HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:58:21] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:58:32] "POST /chatbot HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 22:58:32] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:05] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:05] "GET /static/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [05/Jun/2026 23:05:05] "GET /get-quizzes HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:05] "GET /api/students HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:08] "POST /auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:10] "GET /teacher-dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:10] "GET /static/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [05/Jun/2026 23:05:10] "GET /api/students HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:10] "GET /api/analytics HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:10] "GET /get-quizzes HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:13] "GET /chatbot-page HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:13] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:13] "GET /documents HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:31] "POST /chatbot HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:31] "GET /chat-history HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:40] "GET /auth/logout HTTP/1.1" 302 -
+127.0.0.1 - - [05/Jun/2026 23:05:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Jun/2026 23:05:40] "GET /static/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [05/Jun/2026 23:05:40] "GET /get-quizzes HTTP/1.1" 401 -
+127.0.0.1 - - [05/Jun/2026 23:05:40] "GET /api/students HTTP/1.1" 401 -
